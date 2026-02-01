@@ -1,0 +1,4 @@
+# Build artifacts (installers / binaries)
+*.dmg
+*.AppImage
+*.exe
